@@ -1,56 +1,43 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img alt="Erik Pahor. I build mobile, web and AI products, and make apps as BrightLoopApps." src="assets/hero-light.svg" width="100%"></picture>
+<img src="assets/hero.svg" width="100%" alt="Erik Pahor is a software engineer in Nova Gorica, Slovenia, working on mobile, front-end and AI.">
 
-Reach me on [LinkedIn](https://www.linkedin.com/in/erik-pahor/) or at [mutemuty1@gmail.com](mailto:mutemuty1@gmail.com).
+I'm a software engineer focused on mobile (Flutter) and front-end (React, Vue), with full-stack, automation and applied-AI experience. MSc in Computer and Information Science, University of Ljubljana.
 
-I've spent four years shipping Flutter apps used in the field, Vue and React front-ends, and most recently an AI assistant that operates software for its users. I use agentic tools like Claude Code every day and review every line they write. MSc in Computer and Information Science from the University of Ljubljana; based in Nova Gorica, Slovenia.
+[LinkedIn](https://www.linkedin.com/in/erik-pahor/) · [mutemuty1@gmail.com](mailto:mutemuty1@gmail.com) · [brightloopapps.com](https://brightloopapps.com/)
 
-## Now
+## Apps
 
-<p>
-  <a href="https://lab.brightloopapps.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-lab-dark.svg"><img alt="BrightLoop Lab: a lab that builds itself. On the nights it runs, agents pick ideas from the queue, build and playtest them, and ship only what passes." src="assets/now-lab-light.svg" width="49%"></picture></a>
-  <a href="https://breza-app.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-breza-dark.svg"><img alt="Breza: a private quit vaping app for iPhone and Android." src="assets/now-breza-light.svg" width="49%"></picture></a>
-</p>
+Small apps I make as BrightLoopApps. No ads, no accounts.
 
-The lab is in production. On the nights it runs, a director agent plans the work, builder agents open pull requests, an independent playtester checks each one in a real browser, and only a pass is deployed, with automatic rollback. It first ran on 11 Nov 2026. I designed and built the loop; agents write most of the project code, and I set the queue and review what they flag. [See how it works](https://github.com/MuteMuty/lab#how-it-works), or play [Afterstep](https://afterstep.brightloopapps.com/), its daily puzzle.
+| App | What it is |
+|---|---|
+| **[Breza](https://breza-app.com/)** | A private quit vaping app for iPhone and Android. On Google Play. Coming soon to the App Store. |
+| **[Shrinkling](https://brightloopapps.com/shrinkling/)** | Keep your photos and videos, in less space. Coming soon to the App Store. |
+| **[Dockpup](https://brightloopapps.com/dockpup/)** | A pixel dog that lives in your Mac's Dock. Coming soon to the Mac App Store. |
+| **[Burrowlight](https://brightloopapps.com/burrowlight/)** | A small burrow that lives above your Mac's Dock. Coming soon to the Mac App Store. |
+
+## BrightLoop Lab
+
+**[lab.brightloopapps.com](https://lab.brightloopapps.com/)**: small, original things to play with. On the nights it runs, a director agent plans the work, builder agents open pull requests, an independent playtester checks each one in a real browser, and only a pass is deployed, with automatic rollback. I designed and built the loop; agents write most of the project code. [How it works](https://github.com/MuteMuty/lab#how-it-works)
+
+[Afterstep](https://afterstep.brightloopapps.com/), a daily puzzle where your past self holds the doors · [Inkchime](https://inkchime.brightloopapps.com/), draw lines, hear music · [Sayfold](https://sayfold.brightloopapps.com/), say an idea, get it as text, send it to your repo
 
 ## Experience
 
-**Celtra** &nbsp;<sub>Software Engineer, 2025 – 2026</sub><br>
-Integrated a custom AI assistant into Celtra's internal TypeScript software as part of a team. My part was the integration and extending what it could do, including suggested prompts. Changes to the assistant were gated by LLM-as-a-judge evals, and users could rate each action it took.
+| Company | Role | Years |
+|---|---|---|
+| **Celtra** | Software Engineer | 2025 – 2026 |
+| **FirstClass** | Forward Deployed Engineer | 2023 – 2024 |
+| **RESULT** | Mobile Application Developer | 2022 – 2023 |
+| **Kamino** | Mobile Application Developer | 2022 |
+| **EFOS** | Full-Stack Developer | 2021 |
 
-**FirstClass** &nbsp;<sub>Forward Deployed Engineer, 2023 – 2024</sub><br>
-Built a Python pipeline that turns PDF attachments in Outlook into published reports with charts, cutting manual work by about 90%.
+At Celtra I integrated a custom AI assistant into the internal TypeScript software, as part of a team; changes to it were gated by LLM-as-a-judge evals. At FirstClass I built a Python pipeline that turns PDF attachments into published reports, cutting manual work by about 90%.
 
-**RESULT** &nbsp;<sub>Mobile Application Developer, 2022 – 2023</sub><br>
-Built features for a Flutter app that insurance agencies use to report and mark vehicle damage, and took them through to release.
+## Other projects
 
-**Kamino** &nbsp;<sub>Mobile Application Developer, 2022</sub><br>
-Built a travel and ride-sharing app in Flutter from scratch, on real-time third-party data.
+- **[Telco Churn Prediction](https://github.com/MuteMuty/telco-churn)**: spots 3 in 4 customers about to leave. Python, scikit-learn, ROC-AUC 0.84.
+- **[Pitch Control](https://github.com/MuteMuty/pitch-control)**: a Flutter game you steer with your voice.
+- **DragonHack 2024, Best Software Hack**: co-built an app that counts push-ups with on-device pose estimation.
+- **[Extreme Weather Notifier](https://github.com/MuteMuty/extreme-weather-event-notifier)**: alerts for extreme weather in Slovenia. Co-built with a classmate as coursework.
 
-**EFOS** &nbsp;<sub>Full-Stack Developer, 2021</sub><br>
-Built a Vue and Cordova app for the Slovenian Ministry of Agriculture, with a Java EE and Oracle backend.
-
-## Projects
-
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-dragonhack-dark.svg"><img alt="DragonHack 2024: Best Software Hack. Co-built an app that counts push-ups with on-device pose estimation." src="assets/project-dragonhack-light.svg" width="49%"></picture>
-  <a href="https://github.com/MuteMuty/extreme-weather-event-notifier"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-weather-dark.svg"><img alt="Extreme Weather Notifier: co-built with a classmate as Cloud Computing coursework at the University of Ljubljana. Alerts for extreme weather in Slovenia." src="assets/project-weather-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/MuteMuty/telco-churn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-churn-dark.svg"><img alt="Telco Churn Prediction: spots 3 in 4 customers about to leave." src="assets/project-churn-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/MuteMuty/pitch-control"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pitch-dark.svg"><img alt="Pitch Control: a Flutter game you steer with your voice." src="assets/project-pitch-light.svg" width="49%"></picture></a>
-</p>
-
-<details>
-<summary>More projects</summary>
-<br>
-
-- **[Apartment Listings](https://github.com/MuteMuty/apartment-listings)**: a take-home task. Scrapes apartment listings into PostgreSQL and shows them in an ad-free React app, all started with Docker Compose
-- **[Vectura](https://github.com/MuteMuty/vectura)**: Flutter ride-sharing app to offer, search and join rides, with maps and Bloc
-- **[Flutter Web Shop](https://github.com/MuteMuty/flutter-web-shop)**: mock shopping app on the DummyJSON API, with search, cart and user switching
-- **[Weather](https://github.com/MuteMuty/weather)**: Flutter weather app for Slovenia on the Slovenian Environment Agency's forecast API
-- **[Drink](https://github.com/MuteMuty/APPdrink)**: Flutter app that reminds you to drink water through the day
-
-</details>
-
-**Tools I use most:** Flutter and Dart, TypeScript with React and Vue, Python, Rust, PostgreSQL, Docker, Cloudflare Workers, and LLM tool use with evals.
-
-<sub>Images are generated by [scripts/gen-profile.py](scripts/gen-profile.py). Names are set in Bricolage Grotesque ([SIL OFL](assets/fonts/BricolageGrotesque-OFL.txt)).</sub>
+<sub>The header is generated by [scripts/gen-profile.py](scripts/gen-profile.py) in the BrightLoop dark look. Type: Bricolage Grotesque and Geist ([SIL OFL](assets/fonts/)).</sub>
