@@ -10,7 +10,7 @@ Small apps I make as BrightLoopApps. No ads, no accounts.
 
 | App | What it is |
 |---|---|
-| **[Breza](https://breza-app.com/)** | A private quit vaping app for iPhone and Android. On Google Play. Coming soon to the App Store. |
+| **[Breza](https://breza-app.com/)** | A private quit vaping app for iPhone and Android. On the App Store and Google Play. |
 | **[Shrinkling](https://brightloopapps.com/shrinkling/)** | Keep your photos and videos, in less space. Coming soon to the App Store. |
 | **[Dockpup](https://brightloopapps.com/dockpup/)** | A pixel dog that lives in your Mac's Dock. Coming soon to the Mac App Store. |
 | **[Burrowlight](https://brightloopapps.com/burrowlight/)** | A small burrow that lives above your Mac's Dock. Coming soon to the Mac App Store. |
